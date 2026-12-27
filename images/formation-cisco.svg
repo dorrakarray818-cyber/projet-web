@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360">
+  <rect width="520" height="360" fill="#e8eefb"/>
+  <!-- câbles -->
+  <g stroke="#2d4a7a" stroke-width="4">
+    <line x1="260" y1="120" x2="140" y2="170"/>
+    <line x1="260" y1="120" x2="380" y2="170"/>
+    <line x1="180" y1="188" x2="340" y2="188"/>
+    <line x1="125" y1="206" x2="80" y2="250"/>
+    <line x1="155" y1="206" x2="200" y2="250"/>
+    <line x1="365" y1="206" x2="320" y2="250"/>
+    <line x1="395" y1="206" x2="440" y2="250"/>
+  </g>
+  <!-- routeur -->
+  <circle cx="260" cy="85" r="42" fill="#1f2a44"/>
+  <g stroke="#f2a541" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M238 74 H282 M273 65 L282 74 L273 83"/>
+    <path d="M282 98 H238 M247 89 L238 98 L247 107"/>
+  </g>
+  <!-- switchs -->
+  <rect x="100" y="170" width="80" height="36" rx="6" fill="#2d4a7a"/>
+  <rect x="340" y="170" width="80" height="36" rx="6" fill="#2d4a7a"/>
+  <g fill="#6fc3ff">
+    <rect x="110" y="183" width="10" height="10" rx="2"/>
+    <rect x="126" y="183" width="10" height="10" rx="2"/>
+    <rect x="142" y="183" width="10" height="10" rx="2"/>
+    <rect x="158" y="183" width="10" height="10" rx="2"/>
+    <rect x="350" y="183" width="10" height="10" rx="2"/>
+    <rect x="366" y="183" width="10" height="10" rx="2"/>
+    <rect x="382" y="183" width="10" height="10" rx="2"/>
+    <rect x="398" y="183" width="10" height="10" rx="2"/>
+  </g>
+  <!-- ordinateurs -->
+  <g fill="#1f2a44">
+    <rect x="55" y="250" width="50" height="34" rx="4"/>
+    <rect x="74" y="284" width="12" height="8"/>
+    <rect x="64" y="292" width="32" height="5" rx="2"/>
+    <rect x="175" y="250" width="50" height="34" rx="4"/>
+    <rect x="194" y="284" width="12" height="8"/>
+    <rect x="184" y="292" width="32" height="5" rx="2"/>
+    <rect x="295" y="250" width="50" height="34" rx="4"/>
+    <rect x="314" y="284" width="12" height="8"/>
+    <rect x="304" y="292" width="32" height="5" rx="2"/>
+    <rect x="415" y="250" width="50" height="34" rx="4"/>
+    <rect x="434" y="284" width="12" height="8"/>
+    <rect x="424" y="292" width="32" height="5" rx="2"/>
+  </g>
+  <g fill="#6fc3ff">
+    <rect x="61" y="256" width="38" height="22" rx="2"/>
+    <rect x="181" y="256" width="38" height="22" rx="2"/>
+    <rect x="301" y="256" width="38" height="22" rx="2"/>
+    <rect x="421" y="256" width="38" height="22" rx="2"/>
+  </g>
+  <text x="260" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" letter-spacing="3" fill="#1f2a44">CCNA 3</text>
+</svg>

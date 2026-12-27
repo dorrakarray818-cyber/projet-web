@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorra Karray | Contact</title>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="haut">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a class="actif" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <header class="titre-page">
+            <h1>Me contacter</h1>
+            <p>Vous avez une offre de stage ou d'emploi, ou vous souhaitez en savoir plus sur mon profil ? Remplissez le formulaire : votre message me sera envoyé par email.</p>
+        </header>
+
+        <div class="contact">
+            <section class="formulaire">
+                <h2>Envoyez-moi un message</h2>
+                <!-- action="mailto:..." : le navigateur ouvre la messagerie pour envoyer le message.
+                     novalidate : on laisse le JavaScript (contact.js) faire la vérification. -->
+                <form action="mailto:dorrakarray818@gmail.com" method="post" enctype="text/plain" onsubmit="return verifierContact()" novalidate>
+                    <fieldset>
+                        <legend>Formulaire de contact</legend>
+
+                        <p class="champ">
+                            <label for="nom">Nom *</label>
+                            <input type="text" id="nom" name="nom" placeholder="Votre nom">
+                        </p>
+
+                        <p class="champ">
+                            <label for="prenom">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom">
+                        </p>
+
+                        <p class="champ">
+                            <label for="entreprise">Entreprise / organisme *</label>
+                            <input type="text" id="entreprise" name="entreprise" placeholder="Nom de votre entreprise">
+                        </p>
+
+                        <p class="champ">
+                            <label for="email">Adresse email *</label>
+                            <input type="email" id="email" name="email" placeholder="exemple@entreprise.com">
+                        </p>
+
+                        <p class="champ">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" placeholder="+216 ...">
+                        </p>
+
+                        <div class="champ">
+                            <span class="etiquette">Vous êtes :</span>
+                            <span class="radios">
+                                <label><input type="radio" name="profil" value="Entreprise" checked> Une entreprise</label>
+                                <label><input type="radio" name="profil" value="Cabinet de recrutement"> Un cabinet de recrutement</label>
+                                <label><input type="radio" name="profil" value="Autre"> Autre</label>
+                            </span>
+                        </div>
+
+                        <p class="champ">
+                            <label for="objet">Objet du message *</label>
+                            <select id="objet" name="objet">
+                                <option value="">-- Choisissez un objet --</option>
+                                <option value="Proposition de stage">Proposition de stage</option>
+                                <option value="Offre d'emploi">Offre d'emploi</option>
+                                <option value="Demande d'entretien">Demande d'entretien</option>
+                                <option value="Demande d'informations">Demande d'informations</option>
+                                <option value="Autre">Autre</option>
+                            </select>
+                        </p>
+
+                        <p class="champ">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" maxlength="500" placeholder="Présentez votre entreprise et votre proposition..." oninput="compterCaracteres()"></textarea>
+                            <small id="compteur">0 / 500 caractères</small>
+                        </p>
+
+                        <p class="champ">
+                            <label class="case"><input type="checkbox" id="accord" name="accord" value="oui"> J'accepte que mes informations soient utilisées uniquement pour me répondre.</label>
+                        </p>
+
+                        <p class="champ-obligatoire">* Champs obligatoires</p>
+
+                        <p>
+                            <button type="submit" class="bouton">Envoyer le message</button>
+                            <button type="reset" class="bouton bouton-gris" onclick="effacerCompteur()">Effacer</button>
+                        </p>
+                    </fieldset>
+                </form>
+            </section>
+
+            <!-- Coordonnées -->
+            <aside class="coordonnees">
+                <h3>Mes coordonnées</h3>
+                <address>
+                    <strong>Dorra Karray</strong><br>
+                    1ère année Génie Informatique<br>
+                    Institut International de Technologie<br>
+                    Sfax, Tunisie<br>
+                    <a href="mailto:dorrakarray818@gmail.com">dorrakarray818@gmail.com</a>
+                </address>
+
+                <p><small>Vous pouvez aussi m'écrire directement à cette adresse.</small></p>
+            </aside>
+        </div>
+    </main>
+
+    <a class="haut-de-page" href="#haut" title="Retour en haut de la page">&uarr;</a>
+
+    <script src="../js/contact.js"></script>
+</body>
+</html>

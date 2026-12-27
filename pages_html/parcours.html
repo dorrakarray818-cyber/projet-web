@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorra Karray | Parcours académique</title>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="haut">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a class="actif" href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <header class="titre-page">
+            <h1>Mon parcours académique</h1>
+            <p>Les grandes étapes de mes études</p>
+        </header>
+
+        <!-- Frise chronologique -->
+        <section>
+            <h2>Mes études</h2>
+            <ol class="frise">
+                <li>
+                    <time datetime="2026">2026 - aujourd'hui</time>
+                    <h3>1ère année du cycle ingénieur - Génie Informatique</h3>
+                    <p><strong>Institut International de Technologie (IIT), Sfax</strong></p>
+                </li>
+                <li>
+                    <time datetime="2023">2023 - 2026</time>
+                    <h3>Licence en Technologies de l'Informatique</h3>
+                    <p><strong>Institut Supérieur des Études Technologiques (ISET) de Sfax</strong></p>
+                    <p>Parcours Réseaux et Services Informatiques, Diplôme obtenu en juin 2026 avec la mention <em>Bien</em>.</p>
+                </li>
+                <li>
+                    <time datetime="2023-06">Juin 2023</time>
+                    <h3>Baccalauréat - section Économie et Gestion</h3>
+                    <p><strong>Lycée 15 Novembre 1955, Sfax</strong></p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Certifications : "voir le certificat" affiche l'image du certificat en grand (js/visionneuse.js) -->
+        <section>
+            <h2>Certifications</h2>
+            <ul class="liste-check">
+                <li><strong>CCNA 3 - Enterprise Networking, Security &amp; Automation</strong> - Cisco Networking Academy</li>
+                <li><strong>Cybersecurity Essentials</strong> - Cisco Networking Academy</li>
+                <li><strong>AI Strategy</strong> - 365 Data Science (2026) - <a href="../images/documents/certificat-ai-strategy.webp" title="Certificat « AI Strategy » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">voir le certificat</a></li>
+                <li><strong>The Machine Learning Process A-Z</strong> - 365 Data Science (2026) - <a href="../images/documents/certificat-machine-learning.webp" title="Certificat « The Machine Learning Process A-Z » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">voir le certificat</a></li>
+                <li><strong>Understanding Cloud Computing</strong> - 365 Data Science (2026) - <a href="../images/documents/certificat-cloud.webp" title="Certificat « Understanding Cloud Computing » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">voir le certificat</a></li>
+                <li><strong>Data Analysis with Excel Pivot Tables</strong> - 365 Data Science (2026) - <a href="../images/documents/certificat-excel.webp" title="Certificat « Data Analysis with Excel Pivot Tables » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">voir le certificat</a></li>
+                <li><strong>Algorithmique et programmation en C (niveau 1)</strong> - Spark Knowledge Center (2023) - <a href="../images/documents/certificat-algo-c.jpg" title="Certificat « Algorithm and C programming Level 1 » - Spark Knowledge Center, octobre 2023" onclick="return afficherImage(this)">voir le certificat</a></li>
+                <li><strong>Public Speaking</strong> - IDER Club, FSEG Sfax (2024) - <a href="../images/documents/certificat-public-speaking.jpg" title="Certificat de participation « Public Speaking » - IDER FSEG Sfax, 27 janvier 2024" onclick="return afficherImage(this)">voir le certificat</a></li>
+            </ul>
+            <p>Plus de détails sur la page <a href="evenements.html">Événements et formations</a>.</p>
+        </section>
+    </main>
+
+    <!-- Fenêtre qui affiche un certificat ou une attestation en grand (remplie par js/visionneuse.js) -->
+    <dialog id="visionneuse" onclick="clicFenetre(event)">
+        <figure id="document-grand"></figure>
+        <button type="button" class="bouton" onclick="fermerImage()">Fermer</button>
+    </dialog>
+
+    <a class="haut-de-page" href="#haut" title="Retour en haut de la page">&uarr;</a>
+
+    <script src="../js/visionneuse.js"></script>
+</body>
+</html>

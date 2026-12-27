@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorra Karray | Événements et formations</title>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="haut">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a class="actif" href="evenements.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <header class="titre-page">
+            <h1>Événements et formations</h1>
+            <p>Les formations et les certifications que j'ai suivies en plus de mes études.</p>
+        </header>
+
+        <!-- Formations Cisco -->
+        <section>
+            <h2>Formations Cisco Networking Academy</h2>
+
+            <article class="evenement">
+                <figure>
+                    <img src="../images/formation-cisco.svg" alt="Illustration d'un réseau d'entreprise avec un routeur, des switchs et des ordinateurs">
+                </figure>
+                <div>
+                    <h3>CCNA 3 : Enterprise Networking, Security &amp; Automation</h3>
+                    <p class="infos">Cisco Networking Academy - certification obtenue</p>
+                    <p>Le troisième module du cursus CCNA, consacré aux réseaux d'entreprise : routage OSPF, sécurité du réseau, listes de contrôle d'accès (ACL), NAT, VPN, qualité de service et automatisation des réseaux.</p>
+                </div>
+            </article>
+
+            <article class="evenement">
+                <figure>
+                    <img src="../images/formation-cybersecurite.svg" alt="Illustration d'un bouclier avec un cadenas">
+                </figure>
+                <div>
+                    <h3>Cybersecurity Essentials</h3>
+                    <p class="infos">Cisco Networking Academy - certification obtenue</p>
+                    <p>Les bases de la cybersécurité : les menaces et les attaques, la protection des données et des réseaux, et les bonnes pratiques de sécurité.</p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Formations en ligne : un clic sur un certificat l'affiche en grand (js/visionneuse.js) -->
+        <section>
+            <h2>Formations en ligne 365 Data Science</h2>
+            <p class="infos">Quatre certificats obtenus le <time datetime="2026-11-19">19 novembre 2026</time>. Cliquez sur un certificat pour l'afficher en grand.</p>
+            <div class="galerie certificats">
+                <figure>
+                    <a href="../images/documents/certificat-ai-strategy.webp" title="Certificat « AI Strategy » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">
+                        <img class="miniature" src="../images/documents/certificat-ai-strategy.webp" alt="Mon certificat AI Strategy de 365 Data Science">
+                    </a>
+                    <figcaption><strong>AI Strategy</strong> : utiliser l'intelligence artificielle dans une entreprise</figcaption>
+                </figure>
+                <figure>
+                    <a href="../images/documents/certificat-machine-learning.webp" title="Certificat « The Machine Learning Process A-Z » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">
+                        <img class="miniature" src="../images/documents/certificat-machine-learning.webp" alt="Mon certificat The Machine Learning Process A-Z de 365 Data Science">
+                    </a>
+                    <figcaption><strong>The Machine Learning Process A-Z</strong> : les étapes d'un projet de machine learning</figcaption>
+                </figure>
+                <figure>
+                    <a href="../images/documents/certificat-cloud.webp" title="Certificat « Understanding Cloud Computing » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">
+                        <img class="miniature" src="../images/documents/certificat-cloud.webp" alt="Mon certificat Understanding Cloud Computing de 365 Data Science">
+                    </a>
+                    <figcaption><strong>Understanding Cloud Computing</strong> : les bases du cloud</figcaption>
+                </figure>
+                <figure>
+                    <a href="../images/documents/certificat-excel.webp" title="Certificat « Data Analysis with Excel Pivot Tables » - 365 Data Science, 19 novembre 2026" onclick="return afficherImage(this)">
+                        <img class="miniature" src="../images/documents/certificat-excel.webp" alt="Mon certificat Data Analysis with Excel Pivot Tables de 365 Data Science">
+                    </a>
+                    <figcaption><strong>Data Analysis with Excel Pivot Tables</strong> : analyser des données avec les tableaux croisés dynamiques d'Excel</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Autres formations -->
+        <section>
+            <h2>Autres formations</h2>
+            <p class="infos">Cliquez sur un certificat pour l'afficher en grand.</p>
+
+            <article class="evenement">
+                <figure>
+                    <a href="../images/documents/certificat-algo-c.jpg" title="Certificat « Algorithm and C programming Level 1 » - Spark Knowledge Center, octobre 2023" onclick="return afficherImage(this)">
+                        <img class="miniature" src="../images/documents/certificat-algo-c.jpg" alt="Mon certificat Algorithm and C programming Level 1 de Spark Knowledge Center">
+                    </a>
+                </figure>
+                <div>
+                    <h3>Algorithmique et programmation en C (niveau 1)</h3>
+                    <p class="infos">Du <time datetime="2023-10-07">7</time> au <time datetime="2023-10-29">29 octobre 2023</time> - Spark Knowledge Center</p>
+                    <p>Une formation sur l'algorithmique et la programmation en langage C.</p>
+                </div>
+            </article>
+
+            <article class="evenement">
+                <figure>
+                    <a href="../images/documents/certificat-public-speaking.jpg" title="Certificat de participation « Public Speaking » - IDER FSEG Sfax, 27 janvier 2024" onclick="return afficherImage(this)">
+                        <img class="miniature" src="../images/documents/certificat-public-speaking.jpg" alt="Mon certificat de participation au séminaire Public Speaking">
+                    </a>
+                </figure>
+                <div>
+                    <h3>Public Speaking : la prise de parole en public</h3>
+                    <p class="infos"><time datetime="2024-01-27">27 janvier 2024</time> - IDER Club, FSEG Sfax</p>
+                    <p>Un séminaire pour apprendre à parler devant un public.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Fenêtre qui affiche un certificat ou une attestation en grand (remplie par js/visionneuse.js) -->
+    <dialog id="visionneuse" onclick="clicFenetre(event)">
+        <figure id="document-grand"></figure>
+        <button type="button" class="bouton" onclick="fermerImage()">Fermer</button>
+    </dialog>
+
+    <a class="haut-de-page" href="#haut" title="Retour en haut de la page">&uarr;</a>
+
+    <script src="../js/visionneuse.js"></script>
+</body>
+</html>

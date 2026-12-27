@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorra Karray | Stages et expériences</title>
+    <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="haut">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a class="actif" href="stages.html">Stages</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <header class="titre-page">
+            <h1>Stages et expériences</h1>
+            <p>Les trois stages que j'ai faits pendant ma licence à l'ISET de Sfax, avec l'attestation de chaque stage.</p>
+        </header>
+
+        <section>
+            <h2>Mes stages</h2>
+
+            <article class="stage">
+                <h3>Stage de fin d'études (PFE) - Supervision et sécurité d'une infrastructure informatique</h3>
+                <dl>
+                    <dt>Lieu</dt>
+                    <dd>Clinisys, Sfax - société de services informatiques spécialisée dans les logiciels pour les établissements de santé</dd>
+                    <dt>Durée</dt>
+                    <dd>Du <time datetime="2026-02-02">2 février</time> au <time datetime="2026-05-23">23 mai 2026</time> (près de 4 mois)</dd>
+                    <dt>Objectif</dt>
+                    <dd>Mettre en place une plateforme qui surveille les performances et la sécurité de l'infrastructure informatique de l'entreprise, et qui automatise la réponse aux incidents.</dd>
+                    <dt>Missions réalisées</dt>
+                    <dd>
+                        <ul>
+                            <li>Supervision des serveurs avec <strong>Prometheus</strong> et Node Exporter, tableaux de bord dans <strong>Grafana</strong></li>
+                            <li>Installation du SIEM <strong>Wazuh</strong> (indexer, serveur, dashboard) et de ses agents sur Linux et Windows</li>
+                            <li>Écriture de règles de détection personnalisées et tests avec un honeypot</li>
+                            <li>Automatisation de la réponse aux incidents avec <strong>Shuffle</strong> et <strong>TheHive</strong>, et envoi des alertes par email</li>
+                        </ul>
+                    </dd>
+                    <dt>Attestation</dt>
+                    <dd><a class="bouton" href="../images/documents/attestation-pfe-clinisys-2026.jpg" title="Attestation de stage PFE - Clinisys, du 2 février au 23 mai 2026" onclick="return afficherImage(this)">Voir l'attestation de stage</a></dd>
+                </dl>
+            </article>
+
+            <article class="stage">
+                <h3>Stage de perfectionnement - Infrastructure réseau</h3>
+                <dl>
+                    <dt>Lieu</dt>
+                    <dd>Clinisys, Sfax</dd>
+                    <dt>Durée</dt>
+                    <dd>Du <time datetime="2025-01-06">6</time> au <time datetime="2025-01-31">31 janvier 2025</time></dd>
+                    <dt>Objectif</dt>
+                    <dd>Proposer une nouvelle architecture pour centraliser et sécuriser le réseau de laboratoires de recherche répartis sur deux bâtiments.</dd>
+                    <dt>Missions réalisées</dt>
+                    <dd>
+                        <ul>
+                            <li>Étude du réseau existant et de ses problèmes (liaison entre les bâtiments, sécurité, Wi-Fi)</li>
+                            <li>Conception de la nouvelle architecture réseau et configuration des équipements</li>
+                            <li>Mise en place d'un accès sécurisé au routeur</li>
+                            <li>Intégration des points d'accès Wi-Fi et d'un contrôleur Wi-Fi (WLC), connexion des postes en Wi-Fi sécurisé</li>
+                        </ul>
+                    </dd>
+                    <dt>Attestation</dt>
+                    <dd><a class="bouton" href="../images/documents/attestation-stage-clinisys-2025.jpg" title="Attestation de stage - Clinisys, du 6 au 31 janvier 2025" onclick="return afficherImage(this)">Voir l'attestation de stage</a></dd>
+                </dl>
+            </article>
+
+            <article class="stage">
+                <h3>Stage d'initiation</h3>
+                <dl>
+                    <dt>Lieu</dt>
+                    <dd>Exadev, Sfax</dd>
+                    <dt>Durée</dt>
+                    <dd>Du <time datetime="2024-01-11">11 janvier</time> au <time datetime="2024-02-03">3 février 2024</time></dd>
+                    <dt>Objectif</dt>
+                    <dd>Découvrir le monde de l'entreprise pendant ma 1ère année de licence.</dd>
+                    <dt>Attestation</dt>
+                    <dd><a class="bouton" href="../images/documents/attestation-stage-exadev-2024.jpg" title="Attestation de stage d'initiation - Exadev, du 11 janvier au 3 février 2024" onclick="return afficherImage(this)">Voir l'attestation de stage</a></dd>
+                </dl>
+            </article>
+
+            <aside>
+                <h3>Je recherche un stage d'été</h3>
+                <p>Pour l'été 2027, je recherche un <strong>stage d'été</strong>. <a href="contact.html">Contactez-moi</a> si vous avez une proposition !</p>
+            </aside>
+        </section>
+    </main>
+
+    <!-- Fenêtre qui affiche un certificat ou une attestation en grand (remplie par js/visionneuse.js) -->
+    <dialog id="visionneuse" onclick="clicFenetre(event)">
+        <figure id="document-grand"></figure>
+        <button type="button" class="bouton" onclick="fermerImage()">Fermer</button>
+    </dialog>
+
+    <a class="haut-de-page" href="#haut" title="Retour en haut de la page">&uarr;</a>
+
+    <script src="../js/visionneuse.js"></script>
+</body>
+</html>
